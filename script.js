@@ -1010,8 +1010,12 @@ function fillNote() {
   document.querySelector("#case-video-links").innerHTML = p.title === "VIVID"
     ? `<a href="${VIVID_PLATFORM_URL}" target="_blank" rel="noreferrer">Open platform / 访问平台 ↗</a>`
     : videos.map((v, i) => `<a href="https://youtu.be/${v.id}" target="_blank" rel="noreferrer">${videos.length > 1 ? `Video ${i + 1}` : "Watch video"} · ${v.label} ↗</a>`).join("");
-  document.querySelector("#note-copy").textContent = p.copy;
-  document.querySelector("#note-cn").textContent = caseCn[current];
+  document.querySelector("#note-copy").textContent = p.title === "COSMIC 1001"
+    ? "An interactive speculative space-news installation, exhibited at ACM Multimedia 2026 in Rio."
+    : p.copy;
+  document.querySelector("#note-cn").textContent = p.title === "COSMIC 1001"
+    ? "以太空探索为主题的推想式新闻互动装置，曾在 ACM Multimedia 2026 里约艺术展展出。"
+    : caseCn[current];
   tagButtons(current, document.querySelector("#case-tags"));
   document.querySelector("#case-count").textContent =
     `${String(current + 1).padStart(2, "0")} / ${String(projects.length).padStart(2, "0")}`;
