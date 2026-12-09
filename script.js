@@ -1043,7 +1043,7 @@ function fillNote() {
         <div class="case-body">
           <h4>From Picking Up to Opening Up: Designing Telephone-Based AI Interaction for Student Emotional Expression</h4>
           <p>Junrui Lu, Yutong Chen, and Shumeng Hou. Accepted for presentation at the HCII 2027 Conference and for publication in the Springer conference proceedings.</p>
-          <p class="case-cn" lang="zh-CN">论文已获 HCII 2027 接收，将在会议报告并发表于 Springer 出版的会议论文集。作者：Junrui Lu、Yutong Chen、Shumeng Hou。最终稿提交截止日期：2027 年 1 月 29 日。</p>
+          <p class="case-cn" lang="zh-CN">论文提案已获 HCII 2027 接收，将作会议报告并收录于 Springer 会议论文集，前提是按时提交最终稿并完成会议注册。作者：Junrui Lu、Yutong Chen、Shumeng Hou。最终稿提交截止日期：2027 年 1 月 29 日；注册截止日期：2027 年 2 月 12 日。</p>
           <div class="cosmic-links"><a href="https://2027.hci.international/guidelines-for-final-camera-ready-papers.html" target="_blank" rel="noreferrer">Camera-ready guidelines ↗</a><a href="https://2027.hci.international/program.html" target="_blank" rel="noreferrer">HCII 2027 programme ↗</a><a href="https://2027.hci.international/proceedings.html" target="_blank" rel="noreferrer">Conference proceedings ↗</a></div>
         </div>
       </section>`;
