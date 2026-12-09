@@ -1033,7 +1033,7 @@ function fillNote() {
         <div class="case-label"><span>02</span><h3>Publication record<small>论文信息</small></h3></div>
         <div class="case-body"><h4>COSMIC 1001: Engaging Future Speculation on Space Exploration with Generative AI</h4><p>Lingyu Peng, Yu Liang, Ying Zhang, Chang Ge, and Qingchuan Li. ACM Multimedia 2026. DOI: 10.1145/3767308.3838312.</p><p class="case-cn" lang="zh-CN">说明：你参与的是 COSMIC 1001 的 Interactive Art 艺术展展示；上述论文的正式作者名单不含你的姓名，因此此处将论文作为项目背景信息列出，不将论文署名或研究贡献归于你。</p></div>
       </section>
-      <section class="cosmic-video-section"><header><span>03</span><div><h3>Project video<small>作品视频</small></h3></div></header><div class="cosmic-video-frame"><iframe src="https://player.vimeo.com/video/1185854585" title="COSMIC 1001 project video" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div></section>`;
+      <section class="cosmic-video-section"><header><span>03</span><div><h3>Project video<small>作品视频</small></h3></div></header><div class="cosmic-video-frame"><iframe src="https://player.vimeo.com/video/1185854585?app_id=122963" title="COSMIC 1001 project video" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div></section>`;
     return;
   }
   if (p.title === "From Picking Up to Opening Up") {
