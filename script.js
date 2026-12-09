@@ -1033,7 +1033,17 @@ function fillNote() {
         <div class="case-label"><span>02</span><h3>Publication record<small>论文信息</small></h3></div>
         <div class="case-body"><h4>COSMIC 1001: Engaging Future Speculation on Space Exploration with Generative AI</h4><p>Lingyu Peng, Yu Liang, Ying Zhang, Chang Ge, and Qingchuan Li. ACM Multimedia 2026. DOI: 10.1145/3767308.3838312.</p><p class="case-cn" lang="zh-CN">说明：你参与的是 COSMIC 1001 的 Interactive Art 艺术展展示；上述论文的正式作者名单不含你的姓名，因此此处将论文作为项目背景信息列出，不将论文署名或研究贡献归于你。</p></div>
       </section>
-      <section class="cosmic-video-section"><header><span>03</span><div><h3>Project video<small>作品视频</small></h3></div></header><div class="cosmic-video-frame"><iframe src="https://player.vimeo.com/video/1185854585?app_id=122963" title="COSMIC 1001 project video" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div></section>`;
+      <section class="cosmic-gallery-section"><header><span>03</span><div><h3>Exhibition in Rio<small>里约展览现场</small></h3></div></header><div class="cosmic-gallery cosmic-exhibition-gallery">
+        <figure><img src="assets/projects/cosmic-1001/exhibition-01.jpg" alt="COSMIC 1001 exhibition display at ACM Multimedia 2026" loading="lazy"><figcaption>作品在 ACM Multimedia 2026 Interactive Art 展区展出</figcaption></figure>
+        <figure><img src="assets/projects/cosmic-1001/exhibition-02.jpg" alt="COSMIC 1001 poster and screen at the exhibition" loading="lazy"><figcaption>COSMIC 1001 展板与现场屏幕</figcaption></figure>
+        <figure><img src="assets/projects/cosmic-1001/exhibition-03.jpg" alt="A visitor viewing the COSMIC 1001 exhibition" loading="lazy"><figcaption>观众在展览现场观看作品</figcaption></figure>
+      </div></section>
+      <section class="cosmic-gallery-section"><header><span>04</span><div><h3>Project visuals<small>项目视觉</small></h3></div></header><div class="cosmic-gallery cosmic-visual-gallery">
+        <figure><img src="assets/projects/cosmic-1001/visual-01.png" alt="Speculative orbital station near Saturn" loading="lazy"><figcaption>土星轨道空间站场景</figcaption></figure>
+        <figure><img src="assets/projects/cosmic-1001/visual-02.png" alt="Large speculative orbital habitat among Saturn's rings" loading="lazy"><figcaption>土星环附近的未来栖居空间</figcaption></figure>
+        <figure><img src="assets/projects/cosmic-1001/visual-03.png" alt="COSMIC 1001 future news interface" loading="lazy"><figcaption>COSMIC 1001 未来新闻交互界面</figcaption></figure>
+      </div></section>
+      <section class="cosmic-video-section"><header><span>05</span><div><h3>Project video<small>作品视频</small></h3></div></header><div class="cosmic-video-frame"><iframe src="https://player.vimeo.com/video/1185854585?app_id=122963" title="COSMIC 1001 project video" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div></section>`;
     return;
   }
   if (p.title === "From Picking Up to Opening Up") {
