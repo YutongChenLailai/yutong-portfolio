@@ -1483,6 +1483,13 @@ img[src*="community-feedback-vibe-coding/"][src*="cover"],img[src*="sketches-as-
 .cosmic-video-section h3 small{margin-left:12px;color:#aaa;font-size:16px;font-weight:400}
 .cosmic-video-frame{position:relative;width:100%;aspect-ratio:16/9;background:#111}
 .cosmic-video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.cosmic-media-row .case-body{max-width:none;width:100%}
+.cosmic-media-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.cosmic-media-pair figure{min-width:0;margin:0}
+.cosmic-media-pair img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#111}
+.cosmic-media-pair .cosmic-video-frame{width:100%;aspect-ratio:16/9}
+.cosmic-media-pair figcaption{margin-top:10px;color:#aaa;font-size:14px;line-height:1.5}
+@media(max-width:760px){.cosmic-media-pair{grid-template-columns:1fr}}
 @media(max-width:760px){.cosmic-video-section{padding:44px 0}.cosmic-links{display:grid;grid-template-columns:1fr}.cosmic-links a{width:100%}}
 
 .cosmic-gallery-section{padding:clamp(40px,8vw,100px) max(0px,8vw);border-bottom:1px solid #fff;background:#000;color:#fff}

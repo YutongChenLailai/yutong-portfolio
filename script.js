@@ -1027,17 +1027,16 @@ function fillNote() {
         <div class="case-label"><span>01</span><h3>Project &amp; exhibition<small>项目与艺术展</small></h3></div>
         <div class="case-body">
           <div class="bilingual-pair"><p lang="en">COSMIC 1001 turns the history of space exploration into a speculative news experience. Visitors browse an archive of past missions, ask questions about possible futures, and encounter AI-generated news stories that gather in a shared “Future Tunnel.” I joined the project by chance while travelling in Australia and later participated in presenting the work in the Interactive Art exhibition at ACM Multimedia 2026 in Rio de Janeiro, Brazil.</p><p class="case-cn" lang="zh-CN">COSMIC 1001 将太空探索史转化为关于未来的新闻体验：观众浏览历史任务档案、提出关于未来的问题，并观看 AI 生成的未来新闻汇入共享的“Future Tunnel”。我在澳洲旅行期间偶然加入这个项目，之后参与作品在巴西里约热内卢 ACM Multimedia 2026 Interactive Art 艺术展的展示。</p></div>
-          <div class="cosmic-links"><a href="https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf" target="_blank" rel="noreferrer">Official conference programme / 会议官方日程 ↗</a><a href="https://doi.org/10.1145/3767308.3838312" target="_blank" rel="noreferrer">Published paper / 正式论文 ↗</a><a href="https://player.vimeo.com/video/1185854585" target="_blank" rel="noreferrer">Open project video on Vimeo ↗</a></div>
+          <div class="cosmic-links"><a href="https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf" target="_blank" rel="noreferrer">Official conference programme / 会议官方日程 ↗</a></div>
         </div>
       </section>
-      <section class="case-section cosmic-paper">
-        <div class="case-label"><span>02</span><h3>Publication record<small>论文信息</small></h3></div>
-        <div class="case-body"><h4>COSMIC 1001: Engaging Future Speculation on Space Exploration with Generative AI</h4><p>Lingyu Peng, Yu Liang, Ying Zhang, Chang Ge, and Qingchuan Li. ACM Multimedia 2026. DOI: 10.1145/3767308.3838312.</p><p class="case-cn" lang="zh-CN">说明：你参与的是 COSMIC 1001 的 Interactive Art 艺术展展示；上述论文的正式作者名单不含你的姓名，因此此处将论文作为项目背景信息列出，不将论文署名或研究贡献归于你。</p></div>
-      </section>
-      <section class="cosmic-gallery-section"><header><span>03</span><div><h3>Exhibition in Rio<small>里约展览现场</small></h3></div></header><div class="cosmic-gallery cosmic-exhibition-gallery">
-        <figure><img src="assets/projects/cosmic-1001/exhibition-01.jpg" alt="COSMIC 1001 exhibition display at ACM Multimedia 2026" loading="lazy"><figcaption>作品在 ACM Multimedia 2026 Interactive Art 展区展出</figcaption></figure>
-      </div></section>
-      <section class="cosmic-video-section"><header><span>04</span><div><h3>Project video<small>作品视频</small></h3></div></header><div class="cosmic-video-frame"><iframe src="https://player.vimeo.com/video/1185854585?app_id=122963" title="COSMIC 1001 project video" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div></section>`;
+      <section class="case-section cosmic-media-row">
+        <div class="case-label"><span>02</span><h3>Rio exhibition &amp; video<small>里约展览与作品视频</small></h3></div>
+        <div class="case-body"><div class="cosmic-media-pair">
+          <figure><img src="assets/projects/cosmic-1001/exhibition-01.jpg?v=media-row-20261209" alt="COSMIC 1001 exhibition display at ACM Multimedia 2026 in Rio de Janeiro" loading="lazy"><figcaption>Exhibition in Rio / 里约展览现场</figcaption></figure>
+          <figure><div class="cosmic-video-frame"><iframe src="https://player.vimeo.com/video/1185854585?app_id=122963" title="COSMIC 1001 project video" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div><figcaption>Project video / 作品视频</figcaption></figure>
+        </div></div>
+      </section>`;
     return;
   }
   if (p.title === "From Picking Up to Opening Up") {
