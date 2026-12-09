@@ -251,6 +251,13 @@ const projects = [
     image: "assets/projects/vivid-cover-20261105.png",
     copy: "A generative-AI-assisted platform through which residents revisit, correct, and discuss place-based community memories.",
   },
+  {
+    title: "COSMIC 1001",
+    role: "Interactive art on speculative space futures.",
+    medium: "Interactive art · generative AI · space exploration",
+    image: "https://i.vimeocdn.com/video/2149399419-a3c01a47a884bc07ce197fe8d32d7716fec0e6e88900ed11ff468c396e761ed8-d_295x166",
+    copy: "An interactive installation that turns the history of space exploration into a speculative news experience. I joined the project while travelling in Australia and later participated in its Interactive Art exhibition at ACM Multimedia 2026 in Rio de Janeiro.",
+  },
 ];
 const projectThumbnail = (src) =>
   src === "assets/projects/community-feedback-vibe-coding/cover/cover.webp"
@@ -272,6 +279,7 @@ const caseCn = [
   "研究恐惧如何被环境、制度与社会传播持续喂养的实验影像。",
   "Drown in Algae 探索如何通过生命界面与反馈机制，让不可见的污染、生态修复及其环境价值变得可感知、可理解、可参与。",
   "一个支持居民重新讲述、修正并讨论社区空间记忆的生成式 AI 交互平台。",
+  "一件将太空探索史转化为未来新闻体验的互动装置。我在澳洲旅行期间偶然加入项目，之后参与作品在巴西里约热内卢 ACM Multimedia 2026 的 Interactive Art 艺术展。",
 ];
 const projectTags = [
   ["Critical Design", "VR", "Speculative"],
@@ -285,6 +293,7 @@ const projectTags = [
   ["Moving Image", "Social Psychology"],
   ["Ecology", "Bio-art", "Installation"],
   ["Human–AI Interaction", "Community Memory", "Platform"],
+  ["Interactive Art", "Generative AI", "Space Exploration"],
 ];
 const projectVideos = [
   [
@@ -340,6 +349,7 @@ const projectVideos = [
   [{ id: "7PBkRF7aY6c", title: "Closet X", label: "System film / 系统展示" }],
   [],
   [{ id: "bo7ichlhwmQ", title: "Feeding Fear", label: "Full film / 完整影像" }],
+  [],
   [],
   [],
 ];
@@ -418,7 +428,7 @@ const portfolioSeries = {
   "Plated Fantasies": platedFantasiesPortfolioSeries,
 };
 // Keep every project's parallel content aligned with the curated portfolio order.
-const displayOrder = [10, 0, 3, 9, 1, 4, 5, 6, 7, 8, 2];
+const displayOrder = [11, 10, 0, 3, 9, 1, 4, 5, 6, 7, 8, 2];
 const reorder = (items) => displayOrder.map((index) => items[index]);
 projects.splice(0, projects.length, ...reorder(projects));
 caseCn.splice(0, caseCn.length, ...reorder(caseCn));
@@ -497,9 +507,25 @@ caseCn.splice(1, 0,
 );
 projectTags.splice(1, 0,["Human–AI Interaction", "Vibe Coding", "Community Feedback"], ["HCI", "Video", "Visual Communication"]);
 projectVideos.splice(1, 0, [], []);
+Object.keys(publications).filter(key => Number(key) >= 1).sort((a, b) => b - a).forEach((key) => {
+  publications[Number(key) + 1] = publications[key];
+  delete publications[key];
+});
+projects.splice(1, 0, {
+  title: "From Picking Up to Opening Up",
+  role: "Telephone-based AI interaction for student emotional expression.",
+  medium: "HCI · conversational AI · emotional expression",
+  image: "assets/projects/vivid-cover-20261105.png",
+  copy: "The paper proposal was accepted for presentation at HCII 2027 and for publication in the Springer conference proceedings, subject to camera-ready submission and conference registration. The study explores how telephone-based AI interaction can support students in expressing emotions.",
+});
+caseCn.splice(1, 0, "论文研究电话式 AI 交互如何支持学生表达情绪。稿件已获 HCII 2027 接收，将作会议报告并发表于 Springer 会议论文集。你是论文作者之一。 ");
+projectTags.splice(1, 0, ["HCI", "Conversational AI", "Emotional Expression"]);
+projectVideos.splice(1, 0, []);
 const projectYears = {
   "Community Feedback in Vibe Coding": 2027,
   "Sketches as Previews": 2027,
+  "From Picking Up to Opening Up": 2027,
+  "COSMIC 1001": 2026,
   VIVID: 2026,
   PoopSlaves: 2025,
   "Value Machine": 2025,
@@ -994,6 +1020,35 @@ function fillNote() {
   const nextButton = document.querySelector("#note-next");
   previousButton.setAttribute("aria-label", `Previous project: ${previousProject.title}`);
   nextButton.setAttribute("aria-label", `Next project: ${nextProject.title}`);
+  if (p.title === "COSMIC 1001") {
+    document.querySelector("#case-sections").innerHTML = `
+      <section class="case-section cosmic-overview">
+        <div class="case-label"><span>01</span><h3>Project &amp; exhibition<small>项目与艺术展</small></h3></div>
+        <div class="case-body">
+          <div class="bilingual-pair"><p lang="en">COSMIC 1001 turns the history of space exploration into a speculative news experience. Visitors browse an archive of past missions, ask questions about possible futures, and encounter AI-generated news stories that gather in a shared “Future Tunnel.” I joined the project by chance while travelling in Australia and later participated in presenting the work in the Interactive Art exhibition at ACM Multimedia 2026 in Rio de Janeiro, Brazil.</p><p class="case-cn" lang="zh-CN">COSMIC 1001 将太空探索史转化为关于未来的新闻体验：观众浏览历史任务档案、提出关于未来的问题，并观看 AI 生成的未来新闻汇入共享的“Future Tunnel”。我在澳洲旅行期间偶然加入这个项目，之后参与作品在巴西里约热内卢 ACM Multimedia 2026 Interactive Art 艺术展的展示。</p></div>
+          <div class="cosmic-links"><a href="https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf" target="_blank" rel="noreferrer">Official conference programme / 会议官方日程 ↗</a><a href="https://doi.org/10.1145/3767308.3838312" target="_blank" rel="noreferrer">Published paper / 正式论文 ↗</a><a href="https://player.vimeo.com/video/1185854585" target="_blank" rel="noreferrer">Open project video on Vimeo ↗</a></div>
+        </div>
+      </section>
+      <section class="case-section cosmic-paper">
+        <div class="case-label"><span>02</span><h3>Publication record<small>论文信息</small></h3></div>
+        <div class="case-body"><h4>COSMIC 1001: Engaging Future Speculation on Space Exploration with Generative AI</h4><p>Lingyu Peng, Yu Liang, Ying Zhang, Chang Ge, and Qingchuan Li. ACM Multimedia 2026. DOI: 10.1145/3767308.3838312.</p><p class="case-cn" lang="zh-CN">说明：你参与的是 COSMIC 1001 的 Interactive Art 艺术展展示；上述论文的正式作者名单不含你的姓名，因此此处将论文作为项目背景信息列出，不将论文署名或研究贡献归于你。</p></div>
+      </section>
+      <section class="cosmic-video-section"><header><span>03</span><div><h3>Project video<small>作品视频</small></h3></div></header><div class="cosmic-video-frame"><iframe src="https://player.vimeo.com/video/1185854585" title="COSMIC 1001 project video" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div></section>`;
+    return;
+  }
+  if (p.title === "From Picking Up to Opening Up") {
+    document.querySelector("#case-sections").innerHTML = `
+      <section class="case-section hcii-acceptance">
+        <div class="case-label"><span>01</span><h3>HCII 2027 acceptance<small>论文录用</small></h3></div>
+        <div class="case-body">
+          <h4>From Picking Up to Opening Up: Designing Telephone-Based AI Interaction for Student Emotional Expression</h4>
+          <p>Junrui Lu, Yutong Chen, and Shumeng Hou. Accepted for presentation at the HCII 2027 Conference and for publication in the Springer conference proceedings.</p>
+          <p class="case-cn" lang="zh-CN">论文已获 HCII 2027 接收，将在会议报告并发表于 Springer 出版的会议论文集。作者：Junrui Lu、Yutong Chen、Shumeng Hou。最终稿提交截止日期：2027 年 1 月 29 日。</p>
+          <div class="cosmic-links"><a href="https://2027.hci.international/guidelines-for-final-camera-ready-papers.html" target="_blank" rel="noreferrer">Camera-ready guidelines ↗</a><a href="https://2027.hci.international/program.html" target="_blank" rel="noreferrer">HCII 2027 programme ↗</a><a href="https://2027.hci.international/proceedings.html" target="_blank" rel="noreferrer">Conference proceedings ↗</a></div>
+        </div>
+      </section>`;
+    return;
+  }
   if (p.title === "PoopSlaves") {
     renderPoopSlaves();
     return;
