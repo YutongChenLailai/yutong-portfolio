@@ -1,4 +1,4 @@
-const MEDIA_REVISION = "20261027-white-covers";
+const MEDIA_REVISION = "20261209-cosmic-images";
 const VALUE_MACHINE_COVER_REVISION = "bb51a916";
 const VIVID_PLATFORM_URL = "https://community-memory-prototype.vercel.app/";
 const media = (src) =>
@@ -255,7 +255,7 @@ const projects = [
     title: "COSMIC 1001",
     role: "Interactive art on speculative space futures.",
     medium: "Interactive art · generative AI · space exploration",
-    image: "assets/projects/cosmic-1001/cover.png",
+    image: "assets/projects/cosmic-1001/cover-ring.webp",
     copy: "An interactive installation that turns the history of space exploration into a speculative news experience. I joined the project while travelling in Australia and later participated in its Interactive Art exhibition at ACM Multimedia 2026 in Rio de Janeiro.",
   },
 ];
@@ -989,6 +989,7 @@ function fillNote() {
   note.classList.toggle("value-note", p.title === "Value Machine");
   note.classList.toggle("fetorium-note", p.title === "Fetorium");
   const detailHeroImages = {
+    "COSMIC 1001": "assets/projects/cosmic-1001/detail-saturn.webp",
     "Plated Fantasies": "assets/projects/plated-fantasies/detail/hero.jpg",
     "Closet X": "assets/projects/closet-x/gallery/outcome-01.jpg",
     "Navigating the Past": p.image,
