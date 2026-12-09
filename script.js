@@ -255,7 +255,7 @@ const projects = [
     title: "COSMIC 1001",
     role: "Interactive art on speculative space futures.",
     medium: "Interactive art · generative AI · space exploration",
-    image: "https://i.vimeocdn.com/video/2149399419-a3c01a47a884bc07ce197fe8d32d7716fec0e6e88900ed11ff468c396e761ed8-d_295x166",
+    image: "assets/projects/cosmic-1001/cover.png",
     copy: "An interactive installation that turns the history of space exploration into a speculative news experience. I joined the project while travelling in Australia and later participated in its Interactive Art exhibition at ACM Multimedia 2026 in Rio de Janeiro.",
   },
 ];
@@ -1035,15 +1035,8 @@ function fillNote() {
       </section>
       <section class="cosmic-gallery-section"><header><span>03</span><div><h3>Exhibition in Rio<small>里约展览现场</small></h3></div></header><div class="cosmic-gallery cosmic-exhibition-gallery">
         <figure><img src="assets/projects/cosmic-1001/exhibition-01.jpg" alt="COSMIC 1001 exhibition display at ACM Multimedia 2026" loading="lazy"><figcaption>作品在 ACM Multimedia 2026 Interactive Art 展区展出</figcaption></figure>
-        <figure><img src="assets/projects/cosmic-1001/exhibition-02.jpg" alt="COSMIC 1001 poster and screen at the exhibition" loading="lazy"><figcaption>COSMIC 1001 展板与现场屏幕</figcaption></figure>
-        <figure><img src="assets/projects/cosmic-1001/exhibition-03.jpg" alt="A visitor viewing the COSMIC 1001 exhibition" loading="lazy"><figcaption>观众在展览现场观看作品</figcaption></figure>
       </div></section>
-      <section class="cosmic-gallery-section"><header><span>04</span><div><h3>Project visuals<small>项目视觉</small></h3></div></header><div class="cosmic-gallery cosmic-visual-gallery">
-        <figure><img src="assets/projects/cosmic-1001/visual-01.png" alt="Speculative orbital station near Saturn" loading="lazy"><figcaption>土星轨道空间站场景</figcaption></figure>
-        <figure><img src="assets/projects/cosmic-1001/visual-02.png" alt="Large speculative orbital habitat among Saturn's rings" loading="lazy"><figcaption>土星环附近的未来栖居空间</figcaption></figure>
-        <figure><img src="assets/projects/cosmic-1001/visual-03.png" alt="COSMIC 1001 future news interface" loading="lazy"><figcaption>COSMIC 1001 未来新闻交互界面</figcaption></figure>
-      </div></section>
-      <section class="cosmic-video-section"><header><span>05</span><div><h3>Project video<small>作品视频</small></h3></div></header><div class="cosmic-video-frame"><iframe src="https://player.vimeo.com/video/1185854585?app_id=122963" title="COSMIC 1001 project video" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div></section>`;
+      <section class="cosmic-video-section"><header><span>04</span><div><h3>Project video<small>作品视频</small></h3></div></header><div class="cosmic-video-frame"><iframe src="https://player.vimeo.com/video/1185854585?app_id=122963" title="COSMIC 1001 project video" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div></section>`;
     return;
   }
   if (p.title === "From Picking Up to Opening Up") {
