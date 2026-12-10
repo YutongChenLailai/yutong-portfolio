@@ -1481,6 +1481,7 @@ img[src*="community-feedback-vibe-coding/"][src*="cover"],img[src*="sketches-as-
 .case-tags{flex-wrap:nowrap;gap:8px}
 @media(max-width:900px){.case-tags{flex-wrap:wrap}}
 @media(min-width:761px){.cosmic-overview .cosmic-links a{font-size:14px}}
+@media(min-width:1025px){.cosmic-note .case-hero #note-type,.cosmic-note .case-hero h2,.cosmic-note .case-hero-copy{width:min(600px,45vw)!important}.cosmic-note .case-hero .case-tags{flex-wrap:nowrap!important}}
 .cosmic-paper .case-body h4,.hcii-acceptance .case-body h4{margin:0 0 18px;font-size:clamp(20px,2vw,28px);line-height:1.25}
 .cosmic-video-section{padding:clamp(40px,8vw,100px) max(0px,8vw);border-bottom:1px solid #fff}
 .cosmic-video-section>header{display:flex;align-items:baseline;gap:16px;margin-bottom:24px;padding-bottom:14px;border-bottom:1px solid #555}

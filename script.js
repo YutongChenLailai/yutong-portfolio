@@ -982,6 +982,7 @@ function fillNote() {
   );
   note.classList.toggle("paper-note", Boolean(p.paperPdf));
   note.classList.toggle("community-note", p.title === "Community Feedback in Vibe Coding");
+  note.classList.toggle("cosmic-note", p.title === "COSMIC 1001");
   note.classList.toggle("sketches-note", p.title === "Sketches as Previews");
   note.classList.toggle("single-video-note", videos.length === 1 || p.title === "VIVID");
   note.classList.toggle("plantiever-note", p.title === "Plantiever’s Illusion");
