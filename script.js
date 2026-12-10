@@ -453,7 +453,6 @@ const paperProjects = [
     paperInlineImage: "assets/projects/community-feedback-vibe-coding/paper/workflow.png",
     detailImages: [
       "assets/projects/community-feedback-vibe-coding/gallery/research-finding.webp",
-      "assets/projects/community-feedback-vibe-coding/gallery/comment-synthesis.webp",
     ],
     paperPagePrefix: "assets/projects/community-feedback-vibe-coding/paper/pages/page-",
     paperPageCount: 35,
@@ -1094,7 +1093,7 @@ function fillNote() {
     appendEditorial("Research questions", "研究问题", bilingual(p.paperQuestion, p.paperQuestionCn));
     const studyImage = p.paperInlineImage ? `<figure class="research-figure"><img class="paper-inline-image" src="${p.paperInlineImage}" alt="CoVibe workflow and study design" loading="lazy" decoding="async"><figcaption>CoVibe workflow and two-stage study / CoVibe 工作流与两阶段研究</figcaption></figure>` : "";
     appendEditorial("Study design", "研究设计", `<div class="${p.paperInlineImage ? "covibe-study-layout" : ""}">${bilingual(p.paperMethods, p.paperMethodsCn)}${studyImage}</div>`);
-    const findingsFigures = p.detailImages?.length ? `<div class="covibe-research-figures">${p.detailImages.map((src, index) => `<figure class="research-figure"><img src="${src}" alt="${p.paperTitle}, research figure ${index + 1}" loading="lazy" decoding="async"><figcaption>${index === 0 ? "Research findings / 研究发现" : "Community contribution analysis / 社区贡献分析"}</figcaption></figure>`).join("")}</div>` : "";
+    const findingsFigures = p.detailImages?.length ? `<div class="covibe-research-figures">${p.detailImages.map((src, index) => `<figure class="research-figure"><img src="${src}" alt="${p.paperTitle}, research findings figure ${index + 1}" loading="lazy" decoding="async"><figcaption>Research findings / 研究发现</figcaption></figure>`).join("")}</div>` : "";
     appendEditorial("Key findings", "主要发现", `${bilingual(p.paperFindings, p.paperFindingsCn)}${findingsFigures}`);
     appendEditorial("Contribution", "研究贡献", bilingual(p.paperContribution, p.paperContributionCn));
     appendEditorial("Limitations", "研究局限", bilingual(p.paperLimitations, p.paperLimitationsCn));
