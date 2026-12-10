@@ -1037,10 +1037,18 @@ function fillNote() {
       <section class="case-section cosmic-media-row">
         <div class="case-label"><span>02</span><h3>Rio exhibition &amp; video<small>里约展览与作品视频</small></h3></div>
         <div class="case-body"><div class="cosmic-media-pair">
-          <figure><img src="assets/projects/cosmic-1001/exhibition-01.jpg?v=media-row-20261209" alt="COSMIC 1001 exhibition display at ACM Multimedia 2026 in Rio de Janeiro" loading="lazy"><figcaption>Exhibition in Rio / 里约展览现场</figcaption></figure>
-          <figure><div class="cosmic-video-frame"><iframe src="https://player.vimeo.com/video/1185854585?app_id=122963" title="COSMIC 1001 project video" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div><figcaption>Project video / 作品视频</figcaption></figure>
+          <figure><img src="assets/projects/cosmic-1001/rio-exhibition-row.webp?v=fast-20261210" alt="COSMIC 1001 exhibition display at ACM Multimedia 2026 in Rio de Janeiro" loading="lazy" decoding="async"><figcaption>Exhibition in Rio / 里约展览现场</figcaption></figure>
+          <figure><div class="cosmic-video-frame"><button class="cosmic-video-launch" type="button" aria-label="Play COSMIC 1001 project video"><img src="assets/projects/cosmic-1001/video-poster.webp?v=fast-20261210" alt="COSMIC 1001 video preview" loading="lazy" decoding="async"><span aria-hidden="true">▶</span></button></div><figcaption>Project video / 作品视频</figcaption></figure>
         </div></div>
       </section>`;
+    document.querySelector(".cosmic-video-launch")?.addEventListener("click", (event) => {
+      const frame = document.createElement("iframe");
+      frame.src = "https://player.vimeo.com/video/1185854585?app_id=122963";
+      frame.title = "COSMIC 1001 project video";
+      frame.allow = "autoplay; fullscreen; picture-in-picture";
+      frame.allowFullscreen = true;
+      event.currentTarget.replaceWith(frame);
+    }, { once: true });
     return;
   }
   if (p.title === "From Picking Up to Opening Up") {
