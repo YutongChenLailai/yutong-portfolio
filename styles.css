@@ -1509,3 +1509,28 @@ img[src*="community-feedback-vibe-coding/"][src*="cover"],img[src*="sketches-as-
 .cosmic-gallery img{display:block;width:auto;height:auto;max-width:100%;max-height:70vh;margin-inline:auto;object-fit:contain;background:#000}
 .cosmic-gallery figcaption{margin-top:10px;color:#aaa;font-size:14px;line-height:1.5}
 @media(max-width:760px){.cosmic-gallery-section{padding:44px 0}.cosmic-gallery-section h3{font-size:24px}.cosmic-gallery{grid-template-columns:1fr;gap:24px}}
+
+/* Keep touch scrolling native and text compact on small screens. */
+@media(max-width:760px){
+ html{scroll-behavior:auto}
+ .home-screen,.stage{height:100dvh;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch;transition:opacity 160ms ease}
+ .panel,.project-note{scroll-behavior:auto!important;-webkit-overflow-scrolling:touch}
+ .home-copy h1{font-size:clamp(30px,8.5vw,40px);line-height:1.05}
+ .identity h1,.identity h2{font-size:clamp(24px,6.5vw,32px);line-height:1.12}
+ .case-hero h2,.poop-note .case-hero h2{font-size:clamp(24px,7vw,34px)!important;line-height:1.12!important}
+ .project-item strong{font-size:17px;line-height:1.2}
+ .case-hero #note-copy,.bilingual-pair>p,.case-body>p:first-child{font-size:15px!important;line-height:1.5!important}
+ .case-hero #note-cn,.bilingual-pair>.case-cn{font-size:14px!important;line-height:1.5}
+ .case-label h3,.cosmic-gallery-section h3,.cosmic-video-section h3{font-size:18px!important}
+ .about-resume,.about-resume .cv-cn{font-size:14px!important;line-height:1.5}
+ .about-resume h2,.about-resume h3{font-size:15px!important}
+ .paper-record h4,.cosmic-paper .case-body h4,.hcii-acceptance .case-body h4{font-size:18px!important}
+ .portfolio-rail{scroll-snap-type:x proximity;scroll-behavior:auto}
+ .cursor{display:none!important}
+}
+@media(hover:none),(pointer:coarse){
+ .cursor,.work-pointer{display:none!important}
+ .project-note{touch-action:pan-y}
+ .project-note,.panel{transition:opacity 120ms ease,visibility 0s}
+ .project-note.is-switching .case-hero{transform:none}
+}

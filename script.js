@@ -796,7 +796,7 @@ const navigateNote = (direction) => {
     note.classList.remove("is-switching");
     noteNavLocked = false;
     buttons.forEach((button) => (button.disabled = false));
-  }, reducedMotion ? 0 : 140);
+  }, reducedMotion || matchMedia("(pointer:coarse)").matches ? 0 : 140);
 };
 document.querySelector("#note-next").onclick = () => navigateNote(1);
 document.querySelector("#note-prev").onclick = () => navigateNote(-1);
@@ -838,26 +838,11 @@ const changeTopLevelView = (direction) => {
   return true;
 };
 addEventListener("wheel", (event) => {
+  if (!matchMedia("(hover:hover) and (pointer:fine)").matches) return;
   if (Math.abs(event.deltaY) <= Math.abs(event.deltaX) || Math.abs(event.deltaY) < 18) return;
   if (changeTopLevelView(Math.sign(event.deltaY))) event.preventDefault();
 }, { passive: false });
 
-let pageSwipeStart = null;
-[home, work].forEach((screen) => {
-  screen.addEventListener("pointerdown", (event) => {
-    if (event.pointerType === "mouse" || event.target.closest("button,a")) return;
-    pageSwipeStart = { x: event.clientX, y: event.clientY };
-  });
-  screen.addEventListener("pointerup", (event) => {
-    if (!pageSwipeStart) return;
-    const dx = event.clientX - pageSwipeStart.x;
-    const dy = event.clientY - pageSwipeStart.y;
-    pageSwipeStart = null;
-    if (Math.abs(dy) < 60 || Math.abs(dy) <= Math.abs(dx)) return;
-    changeTopLevelView(dy < 0 ? 1 : -1);
-  });
-  screen.addEventListener("pointercancel", () => (pageSwipeStart = null));
-});
 function closePanels(restoreFocus = true) {
   document.querySelectorAll(".panel").forEach((p) => {
     p.classList.remove("open");
